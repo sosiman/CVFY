@@ -47,11 +47,11 @@ definePageMeta({
       Made with ♥️ by
       <LandingLink
         class="underline"
-        to="https://github.com/claudiabdm"
+        to="https://lockthard.es"
         external
       >
         <span class="text-violet-800">
-          claudiabdm
+          lockthard
         </span>
       </LandingLink>
     </div>
