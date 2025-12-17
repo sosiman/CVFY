@@ -113,6 +113,11 @@ export default defineNuxtConfig({
         file: 'az.json',
         name: 'Azerbaijani',
       },
+      {
+        code: 'uk',
+        file: 'uk.json',
+        name: 'Ukrainian',
+      },
     ],
     lazy: false,
     defaultLocale: 'en',

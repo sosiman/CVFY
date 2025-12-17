@@ -30,6 +30,7 @@ const config = {
     { name: 'de-name', code: 'de' },
     { name: 'ar-name', code: 'ar' },
     { name: 'pt-name', code: 'pt' },
+    { name: 'uk-name', code: 'uk' },
   ],
 }
 
@@ -77,19 +78,13 @@ function getCurrentColor(colorValue: string): {
     <div class="flex justify-between items-center title pt-2 px-6">
       <LandingLogo />
       <a
-        class="buy-me-a-coffee"
-        href="https://ko-fi.com/X8X4COWK0"
+        class="underline text-violet-800 font-semibold"
+        href="https://lockthard.es"
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Buy me a coffee"
+        aria-label="lockthard"
       >
-        <img
-          class="buy-me-a-coffee__image"
-          src="https://cdn.ko-fi.com/cdn/kofi5.png?v=3"
-          width="118px"
-          height="30px"
-          alt="Buy me a coffee button"
-        >
+        lockthard
       </a>
     </div>
     <h2 class="flex flex-wrap text-xl/normal pt-10 px-6 tracking-wide uppercase">

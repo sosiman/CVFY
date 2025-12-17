@@ -47,10 +47,10 @@ const { formSettings, isLoading } = useCvState()
       <a
         class="underline"
         :style="{ color: 'var(--primary)' }"
-        href="https://github.com/claudiabdm"
+        href="https://lockthard.es"
         rel="noopener"
         target="_blank"
-      >claudiabdm</a>
+      >lockthard</a>
       using <b>Nuxt.js</b> + <b>TailwindCSS</b>
     </div>
   </div>
