@@ -28,6 +28,10 @@ ENV HOST=0.0.0.0
 # Copy the built output only
 COPY --from=build /app/.output ./.output
 
+# Ejecutar como usuario no-root
+RUN chown -R node:node /app
+USER node
+
 EXPOSE 3000
 
 CMD ["node", ".output/server/index.mjs"]
